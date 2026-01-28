@@ -1,0 +1,115 @@
+/* App-specific styles */
+
+/* Smooth scroll behavior for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Section z-index stacking */
+section {
+  will-change: transform;
+}
+
+/* Card hover effects */
+.squircle-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Button interactions */
+button:active {
+  transform: scale(0.98);
+}
+
+/* Resource list item animations */
+.resource-item {
+  transition: all 0.2s ease;
+}
+
+.resource-item:hover {
+  transform: translateX(4px);
+}
+
+/* Filter pill animations */
+.filter-pill {
+  transition: all 0.2s ease;
+}
+
+.filter-pill:hover {
+  transform: translateY(-1px);
+}
+
+/* Dialog animations */
+[data-state="open"] {
+  animation: dialogFadeIn 0.2s ease;
+}
+
+@keyframes dialogFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .hero-photo,
+  .cta-photo {
+    width: 88vw !important;
+    height: 40vh !important;
+    left: 6vw !important;
+    top: 12vh !important;
+  }
+  
+  .hero-text,
+  .cta-text {
+    width: 88vw !important;
+    left: 6vw !important;
+    top: 56vh !important;
+  }
+  
+  .hero-headline span,
+  .cta-text h2 {
+    font-size: 32px !important;
+  }
+  
+  .add-card,
+  .details-card,
+  .search-card,
+  .cat-card {
+    width: 88vw !important;
+    height: 50vh !important;
+    left: 6vw !important;
+    top: 40vh !important;
+  }
+  
+  .add-text,
+  .details-text,
+  .search-text,
+  .cat-text {
+    width: 88vw !important;
+    left: 6vw !important;
+    top: 10vh !important;
+  }
+  
+  .add-pill,
+  .details-pill,
+  .search-pill,
+  .cat-pill {
+    display: none !important;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
